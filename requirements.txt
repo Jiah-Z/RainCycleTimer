@@ -1,0 +1,5 @@
+keyboard==0.13.5
+numpy==2.5.2
+Pillow==12.3.0
+pygame-ce==2.5.8
+PyQt5==5.15.11
